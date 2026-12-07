@@ -1,0 +1,17 @@
+Model: TF-IDF + LinearSVC (calibrated)
+Validation accuracy: 0.9975
+Test accuracy:       0.9033
+
+              precision    recall  f1-score   support
+
+     neutral       0.84      0.72      0.78       109
+        calm       0.93      0.97      0.95      1264
+     anxious       0.83      0.82      0.83       360
+         low       0.91      0.91      0.91       874
+  frustrated       0.86      0.83      0.85       409
+  distressed       1.00      0.50      0.67         8
+    hopeless       0.33      0.20      0.25         5
+
+    accuracy                           0.90      3029
+   macro avg       0.82      0.71      0.75      3029
+weighted avg       0.90      0.90      0.90      3029

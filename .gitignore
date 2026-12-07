@@ -1,0 +1,22 @@
+# Secrets — NEVER commit
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local database
+mindcare.db
+mindcare.db-shm
+mindcare.db-wal
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

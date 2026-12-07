@@ -1,0 +1,27 @@
+# ─── ML Training & Evaluation dependencies ────────────────────────────────────
+# Install AFTER requirements.txt:
+#   pip install -r requirements.txt
+#   pip install -r requirements-ml.txt
+#
+# These are NOT needed to run the web server — only for offline training/eval.
+
+# Core (already in requirements.txt, listed for standalone use)
+scikit-learn>=1.5.0
+joblib>=1.4.0
+numpy>=1.26.0
+nltk>=3.9.0
+
+# ─── Dataset download ─────────────────────────────────────────────────────────
+datasets>=2.21.0
+huggingface-hub>=0.24.0
+
+# ─── Transformer models (DistilBERT, RoBERTa) ────────────────────────────────
+transformers>=4.44.0
+torch>=2.4.0
+accelerate>=0.33.0
+
+# ─── Evaluation & visualization ───────────────────────────────────────────────
+matplotlib>=3.9.0
+seaborn>=0.13.0
+pandas>=2.2.0
+tqdm>=4.66.0

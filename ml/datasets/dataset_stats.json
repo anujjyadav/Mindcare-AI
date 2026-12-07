@@ -1,0 +1,46 @@
+{
+  "total": 20155,
+  "train": 15113,
+  "val": 2013,
+  "test": 3029,
+  "label_distribution": {
+    "low": 5817,
+    "frustrated": 2724,
+    "calm": 8422,
+    "neutral": 719,
+    "anxious": 2393,
+    "distressed": 50,
+    "hopeless": 30
+  },
+  "train_distribution": {
+    "low": 4362,
+    "frustrated": 2043,
+    "anxious": 1794,
+    "calm": 6316,
+    "neutral": 539,
+    "distressed": 37,
+    "hopeless": 22
+  },
+  "val_distribution": {
+    "neutral": 71,
+    "anxious": 239,
+    "low": 581,
+    "calm": 842,
+    "frustrated": 272,
+    "distressed": 5,
+    "hopeless": 3
+  },
+  "test_distribution": {
+    "calm": 1264,
+    "low": 874,
+    "frustrated": 409,
+    "anxious": 360,
+    "neutral": 109,
+    "distressed": 8,
+    "hopeless": 5
+  },
+  "sources": {
+    "dair_ai_emotion": 20000,
+    "crisis_supplement": 155
+  }
+}

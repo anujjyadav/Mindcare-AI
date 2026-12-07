@@ -1,0 +1,40 @@
+{
+  "model_name": "tfidf_lr_v1",
+  "model_type": "TF-IDF + Logistic Regression",
+  "emotion_labels": [
+    "neutral",
+    "calm",
+    "anxious",
+    "low",
+    "frustrated",
+    "distressed",
+    "hopeless"
+  ],
+  "label_map": {
+    "0": "anxious",
+    "1": "calm",
+    "2": "distressed",
+    "3": "frustrated",
+    "4": "hopeless",
+    "5": "low",
+    "6": "neutral"
+  },
+  "classes_": [
+    "anxious",
+    "calm",
+    "distressed",
+    "frustrated",
+    "hopeless",
+    "low",
+    "neutral"
+  ],
+  "val_accuracy": 0.9722,
+  "test_accuracy": 0.8828,
+  "tfidf_features": 30000,
+  "ngram_range": [
+    1,
+    3
+  ],
+  "train_size": 17126,
+  "test_size": 3029
+}
