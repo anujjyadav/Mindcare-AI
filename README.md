@@ -1,6 +1,6 @@
 # MindCare AI — Mental Health Support Chatbot
 
-MindCare AI is a full-stack mental health support web application built with **FastAPI**, **SQLAlchemy**, **scikit-learn**, **Google Gemini (`google-genai`)**, and an interactive single-page web interface. It combines natural, context-aware conversational support with validated **PHQ-9** and **GAD-7** clinical screening workflows, an interactive **Chart.js** analytics dashboard, and a multi-layered safety and risk assessment pipeline.
+MindCare AI is a full-stack mental health support web application built with **FastAPI**, **SQLAlchemy**, **scikit-learn** , **Google Gemini (`google-genai`)**, and an interactive single-page web interface. It combines natural, context-aware conversational support with validated **PHQ-9** and **GAD-7** clinical screening workflows, an interactive **Chart.js** analytics dashboard, and a multi-layered safety and risk assessment pipeline.
 
 > **Disclaimer:** MindCare AI is an informational and emotional support tool. It is **not** a licensed therapist, does **not** provide medical diagnoses, and cannot replace professional mental health care or emergency services. If you are in immediate danger, contact emergency services (**112** in India, **911** in the US) or a 24/7 crisis helpline (**KIRAN Mental Health Helpline: 1800-599-0019**).
 
@@ -214,6 +214,8 @@ For cloud platforms such as **Render** or **Railway**:
 - **Build command:** `pip install -r requirements.txt`
 - **Start command:** `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`
 - **Environment variables:** Set `SECRET_KEY`, `GEMINI_API_KEY`, `ALLOWED_ORIGINS`, and a persistent `DATABASE_URL` (PostgreSQL recommended for production).
-#   M i n d c a r e - A I  
- #   M i n d c a r e - A I  
+#   M i n d c a r e - A I 
+ 
+ #   M i n d c a r e - A I 
+ 
  
