@@ -214,3 +214,6 @@ For cloud platforms such as **Render** or **Railway**:
 - **Build command:** `pip install -r requirements.txt`
 - **Start command:** `uvicorn backend.main:app --host 0.0.0.0 --port $PORT`
 - **Environment variables:** Set `SECRET_KEY`, `GEMINI_API_KEY`, `ALLOWED_ORIGINS`, and a persistent `DATABASE_URL` (PostgreSQL recommended for production).
+#   M i n d c a r e - A I  
+ #   M i n d c a r e - A I  
+ 
